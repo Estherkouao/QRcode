@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Carte de visite</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100">
+
+<div class="max-w-6xl mx-auto py-10">
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+        <img
+        src="/media/recto.jpeg"
+        class="rounded-2xl shadow-2xl">
+
+        <img
+        src="/media/verso.jpeg"
+        class="rounded-2xl shadow-2xl">
+
+    </div>
+
+
+    <div class="bg-white rounded-3xl shadow-xl p-10 mt-10">
+
+        <h1 class="text-4xl font-bold">
+            Mireille BOLI-BISSOUMA
+        </h1>
+
+        <p class="text-xl text-orange-600 mt-2">
+            Managing Director
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-5 mt-10">
+
+            <a
+            href="tel:+2250789428715"
+            class="bg-blue-600 hover:bg-blue-700 text-white rounded-xl p-4 text-center">
+
+            📞 Appeler
+
+            </a>
+
+            <a
+            
+            href="https://wa.me/2250789428715"
+            class="bg-green-600 hover:bg-green-700 text-white rounded-xl p-4 text-center">
+
+            💬 WhatsApp
+
+            </a>
+
+            <a
+            href="mailto:mbissouma@eliteburo.com"
+            class="bg-red-600 hover:bg-red-700 text-white rounded-xl p-4 text-center">
+
+            ✉️ Email
+
+            </a>
+
+            <a
+            href="{% url 'telecharger_contact' %}"
+            class="bg-black hover:bg-gray-800 text-white rounded-xl p-4 text-center">
+
+            📥 Enregistrer le contact
+
+            </a>
+
+            <a
+            href="https://eliteburo.com"
+            target="_blank"
+            class="bg-orange-600 hover:bg-orange-700 text-white rounded-xl p-4 text-center">
+
+            🌐 Site web
+
+            </a>
+
+            <a
+            href="https://maps.google.com/?q=Cocody+Riviera+Palmeraie+Abidjan"
+            target="_blank"
+            class="bg-gray-700 hover:bg-gray-900 text-white rounded-xl p-4 text-center">
+
+            📍 Itinéraire
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
